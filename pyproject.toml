@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pycoregamer"
+version = "0.0.1"
+description = "A modular, reusable Python backend framework for games: authentication, players, economy, matches and leaderboards (early development)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+keywords = ["game", "gamedev", "backend", "fastapi", "unity", "godot", "leaderboard", "authentication"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "Framework :: FastAPI",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/talhaaa16/pycoregamer"
+Source = "https://github.com/talhaaa16/pycoregamer"
+Issues = "https://github.com/talhaaa16/pycoregamer/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/pycoregamer", "README.md", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pycoregamer"]
